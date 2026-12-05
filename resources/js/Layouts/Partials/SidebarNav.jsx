@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { Link, router, usePage } from '@inertiajs/react'
 import { HiLogout, HiOutlineX } from 'react-icons/hi'
-import { filterAllowedMenu } from './helpers.cjs'
-import routes from './routes.cjs'
+import { filterAllowedMenu } from './helpers.js'
+import routes from './routes.js'
 import { isEmpty } from 'lodash'
 
 const SidebarItem = ({ item }) => {
